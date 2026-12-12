@@ -111,8 +111,8 @@ export default function WordTable({
                   transition hover:bg-gray-50 dark:hover:bg-gray-700
                   ${w.isMemorized ? 'opacity-60' : ''}`}
               >
-                <span className="font-bold text-base">{w.kanji}</span>
-                <span className="text-blue-500 text-sm">{w.hiragana}</span>
+                <span lang="ja" className="font-bold text-base">{w.kanji}</span>
+                <span lang="ja" className="text-blue-500 text-sm">{w.hiragana}</span>
                 <span className="text-gray-700 dark:text-gray-300 text-sm">{w.meaning}</span>
 
                 <button

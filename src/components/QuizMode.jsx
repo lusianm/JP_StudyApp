@@ -119,21 +119,21 @@ export default function QuizMode({
                       p-8 mb-6 min-h-[260px] flex flex-col items-center justify-center text-center shadow-sm">
         {mode === 'kanji' ? (
           <>
-            <p className="text-5xl font-bold mb-2">{current.kanji}</p>
+            <p lang="ja" className="text-5xl font-bold mb-2">{current.kanji}</p>
             {revealed && (
               <div className="mt-6">
-                <p className="text-blue-500 text-2xl mb-2">{current.hiragana}</p>
+                <p lang="ja" className="text-blue-500 text-2xl mb-2">{current.hiragana}</p>
                 <p className="text-gray-700 dark:text-gray-300 text-xl">{current.meaning}</p>
               </div>
             )}
           </>
         ) : (
           <>
-            <p className="text-blue-500 text-2xl mb-2">{current.hiragana}</p>
+            <p lang="ja" className="text-blue-500 text-2xl mb-2">{current.hiragana}</p>
             <p className="text-gray-700 dark:text-gray-300 text-xl">{current.meaning}</p>
             {revealed && (
               <div className="mt-6">
-                <p className="text-5xl font-bold">{current.kanji}</p>
+                <p lang="ja" className="text-5xl font-bold">{current.kanji}</p>
               </div>
             )}
           </>

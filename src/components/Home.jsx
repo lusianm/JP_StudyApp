@@ -61,8 +61,8 @@ export default function Home({
                 <div key={w.id}
                   className="flex items-center gap-3 p-3 rounded-xl bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700">
                   <div className="flex-1">
-                    <span className="font-bold text-lg mr-2">{w.kanji}</span>
-                    <span className="text-blue-500 text-sm mr-2">{w.hiragana}</span>
+                    <span lang="ja" className="font-bold text-lg mr-2">{w.kanji}</span>
+                    <span lang="ja" className="text-blue-500 text-sm mr-2">{w.hiragana}</span>
                     <span className="text-gray-600 dark:text-gray-400 text-sm">{w.meaning}</span>
                   </div>
                   <span className="text-xs text-gray-400 bg-gray-100 dark:bg-gray-700 px-2 py-1 rounded-full">
